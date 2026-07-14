@@ -1,0 +1,6 @@
+x1=float(input('مختصات x1 را وارد کنيد'))
+y1=float(input('مختصات y1 را وارد کنيد'))
+x2=float(input('مختصات x2 را وارد کنيد'))
+y2=float(input('مختصات y2 را وارد کنيد'))
+distance=math.sqrt((x2-x1)**2+(y2-y1)**2)
+print(f"فاصله بين دو نقطه برابر است با:{distance}")
